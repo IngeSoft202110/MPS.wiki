@@ -4,4 +4,12 @@ Equipo desarrollador del aplicativo MPS para la clase de Ingeniría de Software 
 
 ## Integrantes / Roles 
 
-Emanuel Álvarez Sánchez / Supervisor de desarrollo
+Luis Manuel Peñaranda / Lider de la oficina de envigado
+
+Nicolás Pérez / Supervisor de Arquitectura
+
+Emanuel Álvarez / Supervisor de Desarrollo
+
+Valentina Rozo / Supervisor de Configuración
+
+Jose David Calderón / Supervisor de Q&A
