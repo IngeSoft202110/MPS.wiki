@@ -14,7 +14,7 @@ Equipo desarrollador del aplicativo MPS para la clase de Ingeniería de Software
  escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
 
 ### Nicolás Pérez / Supervisor de Arquitectura
-![](https://raw.githubusercontent.com/IngeSoft202110/MPS/master/assets/NicolasPerez.jpeg)'\n'
+![](https://raw.githubusercontent.com/IngeSoft202110/MPS/master/assets/NicolasPerez.jpeg)
 23 Años, Estudiante de Ingeniería de Sistemas en la Pontificia Universidad Javeriana, asiste a la materia de Ingeniería de Software.
 Encargado de la Arquitectura del producto MPS del equipo de desarrollo Sig Tramonto.
 
