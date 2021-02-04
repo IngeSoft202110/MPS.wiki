@@ -41,7 +41,7 @@ Equipo desarrollador del aplicativo MPS para la clase de Ingeniería de Software
  escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
 
 ### Jose David Calderón / Supervisor de Q&A
- ![](https://raw.githubusercontent.com/IngeSoft202110/MPS/master/assets/Profile_Pic_Jose_Calderon.jpg)
+ 
 
  escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
  escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
