@@ -15,14 +15,11 @@ Equipo desarrollador del aplicativo MPS para la clase de Ingeniería de Software
 
 ### Nicolás Pérez / Supervisor de Arquitectura
 
- escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
- escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
- escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
- escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
- escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
- escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
+23 Años, Estudiante de Ingeniería de Sistemas en la Pontificia Universidad Javeriana, asiste a la materia de Ingeniería de Software.
+Encargado de la Arquitectura del producto MPS del equipo de desarrollo Sig Tramonto.
 
 ### Emanuel Álvarez / Supervisor de Desarrollo
+
 
  escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
  escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
