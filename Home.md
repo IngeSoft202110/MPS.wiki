@@ -1,15 +1,50 @@
 **식 tramonto (Sig tramonto)**
-Equipo desarrollador del aplicativo MPS para la clase de Ingeniría de Software (1492) 2021-1
+Equipo desarrollador del aplicativo MPS para la clase de Ingeniería de Software (1492) 2021-1
 ![](https://raw.githubusercontent.com/IngeSoft202110/MPS/master/assets/Logo_Sig_Tramonto.jpeg)
 
 ## Integrantes / Roles 
 
-Luis Manuel Peñaranda / Lider de la oficina de envigado
+### Luis Manuel Peñaranda / Líder de la oficina de envigado
+
+ escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
+ escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
+ escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
+ escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
+ escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
+ escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
 
 ### Nicolás Pérez / Supervisor de Arquitectura
 
+ escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
+ escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
+ escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
+ escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
+ escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
+ escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
+
 ### Emanuel Álvarez / Supervisor de Desarrollo
+
+ escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
+ escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
+ escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
+ escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
+ escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
+ escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
 
 ### Valentina Rozo / Supervisor de Configuración
 
+ escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
+ escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
+ escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
+ escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
+ escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
+ escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
+
 ### Jose David Calderón / Supervisor de Q&A
+
+ escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
+ escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
+ escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
+ escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
+ escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
+ escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
