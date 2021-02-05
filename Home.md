@@ -22,12 +22,9 @@ Encargado de la Arquitectura del producto MPS del equipo de desarrollo Sig Tramo
 
 ![](https://raw.githubusercontent.com/IngeSoft202110/MPS/master/assets/Profile_Pic_Emanuel_Alvarezs.jpg)
 
- escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
- escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
- escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
- escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
- escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
- escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
+ 20 años, estudiante de ingeniería de sistemas en la Pontificia Universidad Javeriana, apasionado por el desarrollo de software y la codificación.
+ Encargado de supervisar de desarrollo del software del proyecto MPS basado en el diseño realizado con anterioridad.
+
 
 ### Valentina Rozo / Supervisor de Configuración
 
