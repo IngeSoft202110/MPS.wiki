@@ -27,7 +27,7 @@ Encargado de la Arquitectura del producto MPS del equipo de desarrollo Sig Tramo
  Encargado de supervisar de desarrollo del software del proyecto MPS (Managing Parking System).
 
 
-### Valentina Rozo / Supervisor de Configuración
+### Valentina Rozo / Supervisora de Configuración
 
 ![](https://raw.githubusercontent.com/IngeSoft202110/MPS/master/assets/Valentina_Rozo_Bernal.png)
 
