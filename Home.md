@@ -15,6 +15,7 @@ Equipo desarrollador del aplicativo MPS para la clase de Ingeniería de Software
 
 ### Nicolás Pérez / Supervisor de Arquitectura
 ![](https://raw.githubusercontent.com/IngeSoft202110/MPS/master/assets/NicolasPerez.jpeg)
+
 23 Años, Estudiante de Ingeniería de Sistemas en la Pontificia Universidad Javeriana, asiste a la materia de Ingeniería de Software.
 Encargado de la Arquitectura del producto MPS del equipo de desarrollo Sig Tramonto.
 
@@ -28,12 +29,9 @@ Encargado de la Arquitectura del producto MPS del equipo de desarrollo Sig Tramo
 
 ### Valentina Rozo / Supervisor de Configuración
 
- escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
- escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
- escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
- escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
- escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
- escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
+![](https://raw.githubusercontent.com/IngeSoft202110/MPS/master/assets/Valentina_Rozo_Bernal.jpeg)
+
+21 años, estudiante de Ingeniería de Sistemas y Comunicación Social en la Pontificia Universidad Javeriana. Encargada de la gestión de la configuración del proyecto de desarrollo de software MPS (Managing Parking System).
 
 ### Jose David Calderón / Supervisor de Q&A
  
