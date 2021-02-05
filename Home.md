@@ -20,6 +20,7 @@ Encargado de la Arquitectura del producto MPS del equipo de desarrollo Sig Tramo
 
 ### Emanuel Álvarez / Supervisor de Desarrollo
 
+![](https://raw.githubusercontent.com/IngeSoft202110/MPS/master/assets/Profile_Pic_Emanuel_Alvarezs.jpg)
 
  escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
  escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
