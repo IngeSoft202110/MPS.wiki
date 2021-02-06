@@ -4,7 +4,7 @@ Equipo desarrollador del aplicativo MPS para la clase de Ingeniería de Software
 
 ## Integrantes / Roles 
 
-### Luis Manuel Peñaranda / Líder de la oficina de MPA - Envigado
+### Luis Manuel Peñaranda / Líder de la oficina de MPA
 ![](https://raw.githubusercontent.com/IngeSoft202110/MPS/master/assets/20210205_194755%5B1%5D.jpg)
 
 21 años, estudiante de ingeniería de sistemas en la Pontificia Universidad Javeriana. Soy el encargado de liderar el grupo en el desarrollo de nuestro proyecto MPA.
