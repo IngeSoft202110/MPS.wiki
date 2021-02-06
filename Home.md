@@ -4,14 +4,9 @@ Equipo desarrollador del aplicativo MPS para la clase de Ingeniería de Software
 
 ## Integrantes / Roles 
 
-### Luis Manuel Peñaranda / Líder de la oficina de envigado
+### Luis Manuel Peñaranda / Líder de la oficina de MPA - Envigado
 
- escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
- escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
- escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
- escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
- escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
- escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
+21 años, estudiante de ingeniería de sistemas en la Pontificia Universidad Javeriana. Soy el encargado de liderar el grupo en el desarrollo de nuestro proyecto MPA.
 
 ### Nicolás Pérez / Supervisor de Arquitectura
 ![](https://raw.githubusercontent.com/IngeSoft202110/MPS/master/assets/NicolasPerez.jpeg)
