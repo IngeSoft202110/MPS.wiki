@@ -31,6 +31,7 @@ Encargado de la Arquitectura del producto MPS del equipo de desarrollo Sig Tramo
 
 ### Jose David Calderón / Supervisor de Q&A
  
+![](https://raw.githubusercontent.com/IngeSoft202110/MPS/master/assets/jose.jpg)
 
  escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
  escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
