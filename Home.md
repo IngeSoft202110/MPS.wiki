@@ -7,7 +7,7 @@ Equipo desarrollador del aplicativo MPS para la clase de Ingeniería de Software
 ### Luis Manuel Peñaranda / Líder de la oficina de MPA
 ![](https://raw.githubusercontent.com/IngeSoft202110/MPS/master/assets/20210205_194755%5B1%5D.jpg)
 
-21 años, estudiante de ingeniería de sistemas en la Pontificia Universidad Javeriana. Soy el encargado de liderar el grupo en el desarrollo de nuestro proyecto MPA.
+21 años, estudiante de ingeniería de sistemas en la Pontificia Universidad Javeriana. Soy el encargado de liderar el grupo en el desarrollo de nuestro proyecto MPS.
 
 ### Nicolás Pérez / Supervisor de Arquitectura
 ![](https://raw.githubusercontent.com/IngeSoft202110/MPS/master/assets/NicolasPerez.jpeg)
@@ -33,9 +33,5 @@ Encargado de la Arquitectura del producto MPS del equipo de desarrollo Sig Tramo
  
 ![](https://raw.githubusercontent.com/IngeSoft202110/MPS/master/assets/jose.jpg)
 
- escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
- escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
- escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
- escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
- escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
- escriban muchas cosas lindas aquí -->  <-- escriban muchas cosas lindas aquí
+20 años, estudiante de ingeniería de sistemas en la Pontificia Universidad Javeriana.
+Encargado de Q&A en el software del proyecto MPS (Managing Parking System).
